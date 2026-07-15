@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Où se baigner autour de Pélissanne — Guide 2026</title>
+<meta name="description" content="Guide des meilleurs lieux de baignade autour de Pélissanne : étang de Berre, Côte Bleue, calanques, Camargue, lacs et rivières.">
+<style>
+  :root {
+    --sea-deep: #073b4c;
+    --sea: #118ab2;
+    --sea-light: #6ec1e4;
+    --sand: #ffd166;
+    --sun: #ff7200;
+    --coral: #ef476f;
+    --leaf: #06d6a0;
+    --ink: #073b4c;
+    --paper: #fdfaf3;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+  }
+  header.hero {
+    background:
+      radial-gradient(ellipse at top left, rgba(255,209,102,0.35), transparent 55%),
+      linear-gradient(160deg, var(--sea-deep) 0%, var(--sea) 55%, var(--sea-light) 100%);
+    color: #fff;
+    padding: 64px 20px 90px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header.hero::after {
+    content: "";
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 60px;
+    background: var(--paper);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    transform: scaleX(1.4);
+  }
+  header.hero h1 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    margin: 0 0 12px;
+    font-weight: 800;
+  }
+  header.hero p.subtitle {
+    font-size: 1.1rem;
+    max-width: 620px;
+    margin: 0 auto;
+    opacity: 0.95;
+  }
+  nav.pills {
+    max-width: 900px;
+    margin: -50px auto 40px;
+    padding: 0 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+  }
+  nav.pills a {
+    background: #fff;
+    color: var(--sea-deep);
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 14px rgba(7,59,76,0.15);
+    border: 2px solid transparent;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+    white-space: nowrap;
+  }
+  nav.pills a:hover { transform: translateY(-2px); border-color: var(--sun); }
+
+  main { max-width: 900px; margin: 0 auto; padding: 0 20px 60px; }
+
+  section.category {
+    margin-bottom: 48px;
+    scroll-margin-top: 20px;
+  }
+  section.category h2 {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+  section.category .distance-tag {
+    display: inline-block;
+    background: var(--sand);
+    color: var(--sea-deep);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  section.category > p.intro {
+    color: #3a5a66;
+    margin-bottom: 20px;
+    max-width: 68ch;
+  }
+
+  .spot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .spot-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 10px rgba(7,59,76,0.08);
+    border-left: 5px solid var(--sea);
+  }
+  .spot-card.sea { border-left-color: var(--sun); }
+  .spot-card.river { border-left-color: var(--leaf); }
+  .spot-card.camargue { border-left-color: var(--coral); }
+  .spot-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+  }
+  .spot-card .km {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--sea);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .spot-card p {
+    margin: 8px 0 0;
+    font-size: 0.92rem;
+    color: #445;
+  }
+
+  table.beach-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(7,59,76,0.08);
+    margin-bottom: 8px;
+  }
+  table.beach-table th, table.beach-table td {
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 0.92rem;
+  }
+  table.beach-table th {
+    background: var(--sea-deep);
+    color: #fff;
+  }
+  table.beach-table tr:nth-child(even) { background: #f2f8fb; }
+
+  .summary-box {
+    background: linear-gradient(135deg, var(--sea-deep), var(--sea));
+    color: #fff;
+    border-radius: 20px;
+    padding: 28px 30px;
+    margin: 50px 0;
+  }
+  .summary-box h2 { margin-top: 0; }
+  .summary-box ol { margin: 0; padding-left: 20px; }
+  .summary-box li { margin-bottom: 8px; }
+
+  footer {
+    text-align: center;
+    padding: 30px 20px 50px;
+    color: #6b8894;
+    font-size: 0.85rem;
+  }
+  footer a { color: var(--sea); }
+
+  .badge-note {
+    font-size: 0.78rem;
+    background: #fff3e0;
+    color: #7a4a00;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-top: 14px;
+    display: inline-block;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>🌊 Où se baigner autour de Pélissanne</h1>
+  <p class="subtitle">Étang de Berre, Côte Bleue, calanques, Camargue, lacs et rivières — le guide complet des spots de baignade à moins d'1h de route.</p>
+</header>
+
+<nav class="pills">
+  <a href="#etang">Étang de Berre</a>
+  <a href="#cote-bleue">Côte Bleue</a>
+  <a href="#calanques">Calanques</a>
+  <a href="#camargue">Camargue</a>
+  <a href="#eau-douce">Lacs &amp; rivières</a>
+  <a href="#resume">En résumé</a>
+</nav>
+
+<main>
+
+  <section class="category" id="etang">
+    <h2>🏞️ Étang de Berre</h2>
+    <span class="distance-tag">~15-20 min de route</span>
+    <p class="intro">L'option la plus rapide depuis Pélissanne. 16 plages surveillées autour du plan d'eau, saison du 1er juin au 31 août (surveillance quotidienne 10h-18h en juillet-août, week-ends seulement en juin et septembre). Eau plus chaude que la mer, cadre familial — mais c'est un étang, pas la Méditerranée : l'eau peut être trouble selon le vent.</p>
+    <table class="beach-table">
+      <thead><tr><th>Plage</th><th>Commune</th><th>Distance</th></tr></thead>
+      <tbody>
+        <tr><td>Plage des Cabassons</td><td>Saint-Chamas</td><td><strong>~13,6 km</strong> — la plus proche</td></tr>
+        <tr><td>Champigny</td><td>Berre-l'Étang</td><td>~13,7 km</td></tr>
+        <tr><td>Passet / Bouquet</td><td>Berre-l'Étang</td><td>15 km de rives, spots locaux</td></tr>
+        <tr><td>Les Robinsons</td><td>Rognac</td><td>qualité d'eau « très bonne »</td></tr>
+        <tr><td>Romaniquette</td><td>Istres</td><td>grande plage (7 300 m²), vue panoramique</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="category" id="cote-bleue">
+    <h2>🌊 Mer — Côte Bleue</h2>
+    <span class="distance-tag">~30-35 min de route</span>
+    <p class="intro">La vraie Méditerranée la plus proche, avec de petites criques abritées et moins de foule que les calanques de Marseille.</p>
+    <div class="spot-grid">
+      <div class="spot-card sea">
+        <span class="km">Sausset-les-Pins</span>
+        <h3>Baumettes · Petit Nid · la Corniche</h3>
+        <p>Sable/galets, crique abritée du mistral (Petit Nid), douches et restaurants côté Corniche.</p>
+      </div>
+      <div class="spot-card sea">
+        <span class="km">Carry-le-Rouet</span>
+        <h3>Plage de la Tuilière</h3>
+        <p>Petite crique, sable et galets, parking gratuit à proximité.</p>
+      </div>
+      <div class="spot-card sea">
+        <span class="km">La Couronne</span>
+        <h3>Plage du Verdon</h3>
+        <p>La plus grande plage de sable de toute la Côte Bleue (24 000 m²), poste de secours l'été.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="category" id="calanques">
+    <h2>🏖️ Calanques de Marseille</h2>
+    <span class="distance-tag">~45-60 min de route</span>
+    <p class="intro">Les eaux turquoise les plus spectaculaires de la région, mais plus loin et très fréquentées l'été. Certaines calanques ne sont accessibles qu'à pied ou en bateau.</p>
+    <div class="spot-grid">
+      <div class="spot-card sea">
+        <h3>Calanque de Sormiou</h3>
+        <p>La plus grande calanque de Marseille, plage accessible, eaux turquoise.</p>
+      </div>
+      <div class="spot-card sea">
+        <h3>Calanque d'En-Vau</h3>
+        <p>Surnommée « la perle des calanques », petite plage de galets entre deux falaises.</p>
+      </div>
+      <div class="spot-card sea">
+        <h3>Calanque de Port-Pin</h3>
+        <p>Accès facile (30 min de marche), sable et galets, idéale en famille.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="category" id="camargue">
+    <h2>🏝️ Camargue</h2>
+    <span class="distance-tag">~1h de route</span>
+    <p class="intro">Les Saintes-Maries-de-la-Mer, à environ 60 km — du sable fin à perte de vue, ça vaut le détour.</p>
+    <div class="spot-grid">
+      <div class="spot-card camargue">
+        <h3>Plage Napoléon</h3>
+        <p>10 km de sable fin, l'une des plus grandes plages de Camargue.</p>
+      </div>
+      <div class="spot-card camargue">
+        <h3>Plage Crin Blanc</h3>
+        <p>Profondeur progressive, idéale pour les petits enfants.</p>
+      </div>
+      <div class="spot-card camargue">
+        <h3>Plages des Arènes / des Amphores</h3>
+        <p>Proches du centre-ville et du port de plaisance, accès facile.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="category" id="eau-douce">
+    <h2>🏊 Lacs &amp; rivières (eau douce)</h2>
+    <span class="distance-tag">~15-45 min de route</span>
+    <p class="intro">Pour changer du sel, quelques spots d'eau douce accessibles dans un rayon raisonnable.</p>
+    <div class="spot-grid">
+      <div class="spot-card river">
+        <span class="km">~19 km</span>
+        <h3>Plan d'eau Camping Val de Durance</h3>
+        <p>Cadenet — lac de 4 hectares, bonne qualité d'eau, cadre verdoyant.</p>
+      </div>
+      <div class="spot-card river">
+        <span class="km">~20 km</span>
+        <h3>La Durance</h3>
+        <p>Baignade côté Cadenet / Meyrargues, cadre ombragé pour pique-nique.</p>
+      </div>
+      <div class="spot-card river">
+        <span class="km">plus loin</span>
+        <h3>Lac de Peyrolles</h3>
+        <p>Base de loisirs 78 ha, plage surveillée l'été, pataugeoire, jeux d'eau (proche Aix-en-Provence).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="summary-box" id="resume">
+    <h2>📍 En résumé — le plus proche par catégorie</h2>
+    <ol>
+      <li><strong>Le plus rapide :</strong> Étang de Berre côté Saint-Chamas / Berre-l'Étang (~15 min)</li>
+      <li><strong>Vraie mer la plus proche :</strong> Côte Bleue, Sausset-les-Pins / Carry-le-Rouet (~30 min)</li>
+      <li><strong>Eau douce :</strong> Cadenet / Val de Durance (~20 min)</li>
+      <li><strong>Camargue :</strong> Saintes-Maries-de-la-Mer (~1h, mais le sable fin à perte de vue vaut le détour)</li>
+    </ol>
+    <div class="badge-note">Distances approximatives à vol d'oiseau / route directe — vérifie sur Maps selon le trafic estival.</div>
+  </section>
+
+</main>
+
+<footer>
+  Guide compilé pour un usage personnel · sources : GIPREB (etangdeberre.org), Istres Tourisme, Provence7, MarseilleTourisme.fr, MyProvence, Le Platane Provence.
+</footer>
+
+</body>
+</html>
