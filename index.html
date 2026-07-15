@@ -191,6 +191,39 @@
     margin-top: 14px;
     display: inline-block;
   }
+
+  .reservation-alert {
+    background: #fff3e0;
+    border: 2px solid var(--sun);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-top: 20px;
+  }
+  .reservation-alert strong {
+    display: block;
+    font-size: 1rem;
+    color: #7a3c00;
+    margin-bottom: 8px;
+  }
+  .reservation-alert p {
+    margin: 8px 0 0;
+    font-size: 0.9rem;
+    color: #5a3a10;
+  }
+  .reservation-alert a {
+    color: var(--sun);
+    font-weight: 700;
+  }
+
+  .sub-heading {
+    margin-top: 32px;
+    font-size: 1.15rem;
+    color: var(--sea-deep);
+  }
+  .distance-tag.alt {
+    background: var(--coral);
+    color: #fff;
+  }
 </style>
 </head>
 <body>
@@ -268,6 +301,12 @@
         <p>Accès facile (30 min de marche), sable et galets, idéale en famille.</p>
       </div>
     </div>
+    <div class="reservation-alert">
+      <strong>⚠️ Réservation obligatoire en été (Sugiton) — à anticiper</strong>
+      <p>En très haute saison (2026 : 20-21 juin, tous les jours du 27 juin au 30 août, 5-6 et 12-13 septembre), l'accès à la calanque de Sugiton est soumis à une réservation gratuite en ligne. Les créneaux pour un jour J s'ouvrent à J-3 (9h) et se ferment à J-1 (18h) — il faut donc réserver au plus tard la veille, et idéalement dès l'ouverture pour ne pas manquer sa date. L'email de confirmation doit être présenté sur place.</p>
+      <p>Sormiou, Morgiou et En-Vau ne sont pas soumises à ce dispositif de réservation, mais restent conditionnées à la météo incendie (accès pouvant être fermé les jours à risque).</p>
+      <p><strong>Site de réservation :</strong> <a href="https://www.calanques-parcnational.fr" target="_blank" rel="noopener">calanques-parcnational.fr</a></p>
+    </div>
   </section>
 
   <section class="category" id="camargue">
@@ -288,6 +327,16 @@
         <p>Proches du centre-ville et du port de plaisance, accès facile.</p>
       </div>
     </div>
+
+    <h3 class="sub-heading">Un peu plus loin : le Grau-du-Roi (Gard)</h3>
+    <span class="distance-tag alt">~1h15-1h30 de route (~100 km)</span>
+    <p class="intro">Si vous êtes prêts à pousser un peu plus loin que Saintes-Maries-de-la-Mer, la plage de l'Espiguette est une référence régionale — à envisager plutôt comme sortie à la journée.</p>
+    <div class="spot-grid">
+      <div class="spot-card camargue">
+        <h3>Plage de l'Espiguette</h3>
+        <p>10 km de sable fin sauvage et 534 hectares protégés sans aucune construction, dunes sauvages, au sud du Grau-du-Roi et de Port-Camargue. L'une des plus belles et des plus sauvages du littoral méditerranéen français — mais loin, prévoir la journée.</p>
+      </div>
+    </div>
   </section>
 
   <section class="category" id="eau-douce">
@@ -306,7 +355,7 @@
         <p>Baignade côté Cadenet / Meyrargues, cadre ombragé pour pique-nique.</p>
       </div>
       <div class="spot-card river">
-        <span class="km">plus loin</span>
+        <span class="km">~45 min</span>
         <h3>Lac de Peyrolles</h3>
         <p>Base de loisirs 78 ha, plage surveillée l'été, pataugeoire, jeux d'eau (proche Aix-en-Provence).</p>
       </div>
@@ -318,8 +367,9 @@
     <ol>
       <li><strong>Le plus rapide :</strong> Étang de Berre côté Saint-Chamas / Berre-l'Étang (~15 min)</li>
       <li><strong>Vraie mer la plus proche :</strong> Côte Bleue, Sausset-les-Pins / Carry-le-Rouet (~30 min)</li>
-      <li><strong>Eau douce :</strong> Cadenet / Val de Durance (~20 min)</li>
-      <li><strong>Camargue :</strong> Saintes-Maries-de-la-Mer (~1h, mais le sable fin à perte de vue vaut le détour)</li>
+      <li><strong>Calanques :</strong> pensez à réserver en ligne pour Sugiton en été (créneaux J-3 à J-1, voir plus haut)</li>
+      <li><strong>Eau douce :</strong> Cadenet / Val de Durance (~20 min) ou Lac de Peyrolles (~45 min)</li>
+      <li><strong>Camargue :</strong> Saintes-Maries-de-la-Mer (~1h) ou plage de l'Espiguette au Grau-du-Roi pour une sortie à la journée (~1h15-1h30)</li>
     </ol>
     <div class="badge-note">Distances approximatives à vol d'oiseau / route directe — vérifie sur Maps selon le trafic estival.</div>
   </section>
@@ -327,7 +377,7 @@
 </main>
 
 <footer>
-  Guide compilé pour un usage personnel · sources : GIPREB (etangdeberre.org), Istres Tourisme, Provence7, MarseilleTourisme.fr, MyProvence, Le Platane Provence.
+  Guide compilé pour un usage personnel · sources : GIPREB (etangdeberre.org), Istres Tourisme, Provence7, MarseilleTourisme.fr, MyProvence, Le Platane Provence, Parc national des Calanques, Office de Tourisme du Grau-du-Roi.
 </footer>
 
 </body>
